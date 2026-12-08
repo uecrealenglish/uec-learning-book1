@@ -1,0 +1,1 @@
+v0.36: Compact full-dialogue transcript with speaker, English, Korean, per-line audio, optional IPA. Existing full-play and reset preserved. Node syntax checked. Browser/device/light/dark NOT verified.\n
